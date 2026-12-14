@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><link rel="stylesheet" href="style.css">
+<title>Banner on the Ridge</title></head>
+<body><main>
+<header><div class="brand"><i>✦</i> Banner on the Ridge</div>
+<div><strong id="level"></strong><div id="goal"></div></div>
+<div id="phase"></div><button id="pause" aria-label="Pause">Ⅱ</button></header>
+<section>
+<div class="field"><canvas id="board" width="1600" height="1280" aria-label="Battlefield"></canvas></div>
+<aside>
+<div class="sequence"><div class="label">Turn order</div><div id="order"></div></div>
+<article><div class="row"><canvas id="portrait" width="160" height="160"></canvas><div id="identity"></div></div>
+<div id="stats"></div><div class="row"><button id="skill"></button><button id="undo" hidden>Undo</button></div></article>
+<div id="info"></div>
+<div class="actions"><button id="threat">Threat <kbd>T</kbd></button><button id="end">End turn <kbd>E</kbd></button></div>
+</aside></section>
+<footer><div id="legend"><span>Move</span><span>Attack</span><span>Threat</span></div><div id="log" role="status"></div><button id="mute"></button></footer>
+</main>
+<div id="overlay" hidden><div id="sheet"></div></div>
+<script type="module" src="./src/main.js"></script></body></html>
